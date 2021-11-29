@@ -21,12 +21,6 @@
  > used to craft Parts
 * Ingot Of Existence
  > well use like a normal ingot (no tools or armor)
-* Existence Stone
- > used to craft Parts
-* Existence Stone
- > used to craft Parts
-* Existence Stone
- > used to craft Parts
 
 # Foods
 * Golden Steak
