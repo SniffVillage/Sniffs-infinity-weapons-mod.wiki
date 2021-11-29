@@ -8,3 +8,4 @@
  > you cant die like in creative mode (the void and commands can still kill you!)
 ***
 * Dragon Hammers
+ > used to crack open dragon egg cores (damages hammer)
