@@ -1,3 +1,4 @@
+# Items
 * Sword Of Existence
  > kills almost everything (yes i said almost because i dont know if it works with most modded entities).
 * Ring Of Immortality
@@ -13,7 +14,7 @@
 * Infinity Stew
  > infinite food!
 
-># injections
+># Injections
  * Health
  > gives you 5 extra hearts
  * Heal
