@@ -10,8 +10,23 @@
  > used to crack open dragon egg cores (damages hammer + right click).
 
 # Crafting Items
+
+**JUST ENOUGH ITEMS RECOMMENDED FOR RECIPES!**
+
 * Sword Of Existence / Ring Of Immortality Parts
  > used to craft the Sword Of Existence or Ring Of Immortality (depends on which parts you have).
+* Grains Of Existence
+ > used to craft Nugget Of Existence
+* Existence Stone
+ > used to craft Parts
+* Ingot Of Existence
+ > well use like a normal ingot (no tools or armor)
+* Existence Stone
+ > used to craft Parts
+* Existence Stone
+ > used to craft Parts
+* Existence Stone
+ > used to craft Parts
 
 # Foods
 * Golden Steak
