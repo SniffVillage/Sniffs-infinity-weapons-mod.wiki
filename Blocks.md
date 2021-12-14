@@ -1,6 +1,8 @@
 # Material Blocks
  * Block Of Existence
  > like a block of iron
+ * Block Of Infinirite
+ > like a block of iron
 
 # Special Blocks
  * Stone Holder
