@@ -26,7 +26,7 @@
 * Mining Stone
  > used to craft the Existence Stone (can be optained from a Stone Mutant)
 * World Stone
- > used to craft the Existence Stone (can be optained from a Stone Holder)
+ > used to craft the Existence Stone (can be optained from the Stone Holder)
 * Fire Stone
  > used to craft the Existence Stone (can be optained by killing a Fire Keeper)
 * Matter Capsule
