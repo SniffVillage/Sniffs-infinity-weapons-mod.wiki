@@ -24,11 +24,11 @@
 * Ingot Of Infinirite
  > well used like a normal ingot (no armor)
 * Mining Stone
- > used to craft the Existence Stone
+ > used to craft the Existence Stone (can be optained from a Stone Mutant)
 * World Stone
- > used to craft the Existence Stone
+ > used to craft the Existence Stone (can be optained from a Stone Holder)
 * Fire Stone
- > used to craft the Existence Stone
+ > used to craft the Existence Stone (can be optained by killing a Fire Keeper)
 * Matter Capsule
  > fill it with matter
 * Full Matter Capsule
