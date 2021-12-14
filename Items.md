@@ -20,13 +20,19 @@
 * Existence Stone
  > used to craft Parts
 * Ingot Of Existence
- > well use like a normal ingot (no tools or armor)
+ > well used like a normal ingot (no armor)
+* Ingot Of Infinirite
+ > well used like a normal ingot (no armor)
 * Mining Stone
  > used to craft the Existence Stone
 * World Stone
  > used to craft the Existence Stone
 * Fire Stone
  > used to craft the Existence Stone
+* Matter Capsule
+ > fill it with matter
+* Full Matter Capsule
+ > used to craft an Ingot of Existence
 
 # Foods
 * Golden Steak
