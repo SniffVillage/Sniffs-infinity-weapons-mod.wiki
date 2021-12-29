@@ -1,6 +1,6 @@
 # Passive
  * Golden Cow
- > behaves like a cow but cannot be bred!
+ > behaves like a cow but can be bred in version 2.6.3+ with golden wheat
 
  Health: 20
 
